@@ -8,6 +8,7 @@
             "year": "2026",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "25.7%",
             "paper_url": "",
             "code_url": ""
         },
@@ -19,6 +20,7 @@
             "year": "2026",
             "type": "Findings",
             "category": "NLP",
+            "acceptance_rate": "29.7%",
             "paper_url": "https://aclanthology.org/2026.findings-emnlp.968.pdf",
             "code_url": ""
         },
@@ -41,6 +43,7 @@
             "year": "2026",
             "type": "Findings",
             "category": "NLP",
+            "acceptance_rate": "36.7%",
             "paper_url": "https://aclanthology.org/2026.findings-acl.1419.pdf",
             "code_url": ""
         },
@@ -52,6 +55,7 @@
             "year": "2026",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "26.6%",
             "paper_url": "https://openreview.net/pdf?id=QPRQHxrFLQ",
             "code_url": ""
         },
@@ -72,8 +76,10 @@
             "authors": "Seunghan Yang, Juntae Lee, Jihwan Bang, Kyuhong Shim, Minsoo Kim, Simyung Chang",
             "venue": "EMNLP",
             "year": "2025",
-            "type": "Main Oral",
+            "type": "Main",
             "category": "NLP",
+            "presentation": "Oral",
+            "acceptance_rate": "4.0%",
             "paper_url": "https://aclanthology.org/2025.emnlp-main.602.pdf",
             "code_url": ""
         },
@@ -85,6 +91,7 @@
             "year": "2025",
             "type": "Main",
             "category": "NLP",
+            "acceptance_rate": "22.2%",
             "paper_url": "https://aclanthology.org/2025.emnlp-main.533.pdf",
             "code_url": ""
         },
@@ -96,6 +103,7 @@
             "year": "2025",
             "type": "",
             "category": "NLP",
+            "acceptance_rate": "32.0%",
             "paper_url": "https://openreview.net/pdf?id=6BGDGKZN7q",
             "code_url": "https://github.com/DISL-Lab/ReFeed"
         },
@@ -107,6 +115,7 @@
             "year": "2025",
             "type": "Findings",
             "category": "NLP",
+            "acceptance_rate": "37.0%",
             "paper_url": "https://aclanthology.org/2025.findings-naacl.311.pdf",
             "code_url": ""
         },
@@ -118,6 +127,7 @@
             "year": "2025",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "31.9%",
             "paper_url": "https://openreview.net/pdf?id=V3zobHnS61",
             "code_url": "https://github.com/kaist-dmlab/RA-TTA"
         },
@@ -140,6 +150,7 @@
             "year": "2024",
             "type": "Main",
             "category": "NLP",
+            "acceptance_rate": "21.3%",
             "paper_url": "https://aclanthology.org/2024.acl-long.204.pdf",
             "code_url": ""
         },
@@ -151,6 +162,7 @@
             "year": "2024",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "27.5%",
             "paper_url": "https://arxiv.org/pdf/2311.12048",
             "code_url": ""
         },
@@ -162,6 +174,7 @@
             "year": "2024",
             "type": "",
             "category": "Vision",
+            "acceptance_rate": "23.6%",
             "paper_url": "https://arxiv.org/pdf/2311.11178.pdf",
             "code_url": "https://github.com/kaist-dmlab/pcb"
         },
@@ -173,6 +186,7 @@
             "year": "2024",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "23.7%",
             "paper_url": "https://arxiv.org/pdf/2312.08677.pdf",
             "code_url": "https://github.com/kaist-dmlab/DropTop"
         },
@@ -182,8 +196,10 @@
             "authors": "Dahuin Jung, Dongyoon Han, Jihwan Bang, Hwanjun Song",
             "venue": "ICCV",
             "year": "2023",
-            "type": "Oral",
+            "type": "",
             "category": "Vision",
+            "presentation": "Oral",
+            "acceptance_rate": "1.8%",
             "paper_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Jung_Generating_Instance-level_Prompts_for_Rehearsal-free_Continual_Learning_ICCV_2023_paper.pdf",
             "code_url": "https://github.com/naver-ai/dap-cl"
         },
@@ -195,6 +211,7 @@
             "year": "2023",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "31.8%",
             "paper_url": "https://openreview.net/pdf?id=qco4ekz2Epm",
             "code_url": "https://github.com/yonseivnl/sdp"
         },
@@ -206,6 +223,7 @@
             "year": "2022",
             "type": "",
             "category": "ML",
+            "acceptance_rate": "25.6%",
             "paper_url": "https://openreview.net/pdf?id=_kZVnosHbV3",
             "code_url": "https://github.com/kaist-dmlab/MQNet"
         },
@@ -217,6 +235,7 @@
             "year": "2022",
             "type": "",
             "category": "Vision",
+            "acceptance_rate": "25.3%",
             "paper_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Bang_Online_Continual_Learning_on_a_Contaminated_Data_Stream_With_Blurry_CVPR_2022_paper.pdf",
             "code_url": "https://github.com/clovaai/puridiver",
             "video_url": "https://www.youtube.com/watch?v=TIYHBYlhL6I&ab_channel=JihwanBang"
@@ -229,6 +248,7 @@
             "year": "2021",
             "type": "",
             "category": "Vision",
+            "acceptance_rate": "23.7%",
             "paper_url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Bang_Rainbow_Memory_Continual_Learning_With_a_Memory_of_Diverse_Samples_CVPR_2021_paper.pdf",
             "code_url": "https://github.com/clovaai/rainbow-memory",
             "video_url": "https://www.youtube.com/watch?v=65vxyCKQip4"
@@ -241,6 +261,7 @@
             "year": "2020",
             "type": "",
             "category": "Vision",
+            "acceptance_rate": "34.5%",
             "paper_url": "https://openaccess.thecvf.com/content_WACV_2020/papers/Park_SINet_Extreme_Lightweight_Portrait_Segmentation_Networks_with_Spatial_Squeeze_Module_WACV_2020_paper.pdf",
             "code_url": "https://github.com/HYOJINPARK/ExtPortraitSeg"
         },

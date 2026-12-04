@@ -299,7 +299,7 @@
 
         const yearHeader = document.createElement('div');
         yearHeader.className = 'publication-year-header';
-        yearHeader.innerHTML = `<span class="publication-year-label">${year}</span><span class="publication-year-count">${groupedPublications[year].length} item${groupedPublications[year].length > 1 ? 's' : ''}</span>`;
+        yearHeader.innerHTML = `<span class="publication-year-label">${year}</span><span class="publication-year-count">${groupedPublications[year].length} paper${groupedPublications[year].length > 1 ? 's' : ''}</span>`;
 
         const yearList = document.createElement('div');
         yearList.className = 'publication-list';
@@ -360,14 +360,15 @@
     const article = document.createElement('article');
     article.className = 'publication-card';
 
+    // Colors live in main.css (--category-*) so the legend and badges stay in sync
     const categoryColors = {
-      'Vision': '#4285f4',
-      'NLP': '#db4437',
-      'ML': '#0f9d58',
-      'Etc': '#808080'
+      'Vision': 'var(--category-vision)',
+      'NLP': 'var(--category-nlp)',
+      'ML': 'var(--category-ml)',
+      'Etc': 'var(--category-etc)'
     };
 
-    const categoryColor = categoryColors[pub.category] || '#808080';
+    const categoryColor = categoryColors[pub.category] || 'var(--category-etc)';
 
     const venueParts = [pub.venue];
     if (pub.type) {
@@ -378,27 +379,44 @@
     }
     const venueText = venueParts.join(' ');
 
+    // Oral / Spotlight etc. get their own solid badge next to the venue
+    const presentationBadge = pub.presentation
+      ? `<span class="publication-presentation" style="--publication-category-color: ${categoryColor};"><i class="bi bi-mic-fill" aria-hidden="true"></i>${pub.presentation}</span>`
+      : '';
+
+    // Rate shown as "Top N%": orals use the oral rate, Findings use Main + Findings combined
+    let acceptanceRate = '';
+    if (pub.acceptance_rate) {
+      let rateNote = 'Acceptance rate';
+      if (pub.presentation) {
+        rateNote = `${pub.presentation} rate (${pub.presentation.toLowerCase()} papers / submissions)`;
+      } else if (/findings/i.test(pub.type || '')) {
+        rateNote = 'Main + Findings acceptance rate';
+      }
+      acceptanceRate = `<span class="publication-rate" title="${rateNote}">Top ${pub.acceptance_rate}</span>`;
+    }
+
     let links = '';
     if (pub.paper_url) {
-      links += `<a href="${pub.paper_url}">[paper]</a>`;
+      links += `<a href="${pub.paper_url}"><i class="bi bi-file-earmark-text"></i>Paper</a>`;
     }
     if (pub.code_url) {
-      if (links) links += ' <span>|</span> ';
-      links += `<a href="${pub.code_url}">[code]</a>`;
+      links += `<a href="${pub.code_url}"><i class="bi bi-github"></i>Code</a>`;
     }
     if (pub.video_url) {
-      if (links) links += ' <span>|</span> ';
-      links += `<a href="${pub.video_url}">[video]</a>`;
+      links += `<a href="${pub.video_url}"><i class="bi bi-play-circle"></i>Video</a>`;
     }
 
     article.innerHTML = `
       <div class="publication-card-meta">
         <span class="publication-badge" style="--publication-category-color: ${categoryColor};">${venueText}</span>
+        ${presentationBadge}
         <span class="publication-category">${pub.category}</span>
+        ${acceptanceRate}
       </div>
       <h5 class="publication-title">${pub.title}</h5>
       <p class="publication-authors">${pub.authors.replace(/Jihwan Bang/g, '<strong>Jihwan Bang</strong>')}</p>
-      ${links ? `<div class="publication-links">${links}</div>` : ''}
+      ${links ? `<div class="publication-links link-chips">${links}</div>` : ''}
     `;
 
     return article;

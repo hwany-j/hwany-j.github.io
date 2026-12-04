@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Jihwan Bang | Senior AI Researcher</title>
-  <meta content="Jihwan Bang is a Senior AI Researcher working on efficient AI, RAG, continual learning, and vision-language systems." name="description">
+  <title>Jihwan Bang | Staff AI Researcher</title>
+  <meta content="Jihwan Bang is a Staff AI Researcher working on efficient AI, RAG, continual learning, and vision-language systems." name="description">
   <meta content="Jihwan Bang, AI Researcher, Machine Learning, RAG, Continual Learning, Vision Language Models" name="keywords">
 
   <!-- Favicons -->
@@ -15,8 +15,7 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     rel="stylesheet">
 
   <!-- Vendor CSS Files -->
@@ -25,10 +24,9 @@
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=20260319-13" rel="stylesheet">
+  <link href="assets/css/main.css?v=20261204-5" rel="stylesheet">
   <!-- =======================================================
   * Template Name: iPortfolio
   * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
@@ -78,18 +76,19 @@
   <main class="main">
 
     <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
+    <section id="hero" class="hero section">
 
-      <img src="assets/img/bg_img.jpg" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <span class="hero-kicker">Senior AI Researcher</span>
+      <div class="container">
         <h2>Jihwan Bang</h2>
-        <p>I'm <span class="typed" data-typed-items="Researcher, Engineer"></span><span
-            class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span
-            class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-        <div class="hero-summary">
+        <p class="hero-role">Staff AI Researcher at <a
+            href="https://www.qualcomm.com/research/artificial-intelligence">Qualcomm AI Research</a></p>
+        <p class="hero-summary">
           Building efficient AI systems across retrieval-augmented generation, continual learning, and on-device intelligence.
+        </p>
+        <div class="hero-actions">
+          <a href="assets/Bang_Jihwan_Resume.pdf" download class="btn-solid"><i class="bi bi-download"></i> Download CV</a>
+          <a href="https://scholar.google.com/citations?user=molKYzwAAAAJ&amp;hl=ko" class="btn-ghost"><i
+              class="bi bi-mortarboard"></i> Google Scholar</a>
         </div>
       </div>
 
@@ -101,18 +100,15 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>About</h2>
-        <p></p>
       </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <h4>Senior AI Researcher &amp; Engineer</h4>
-        <p class="fst-italic py-3">
-          Jihwan Bang is currently a Senior AI Researcher at <a
+      <div class="container" data-aos="fade-up">
+        <p class="about-bio">
+          Jihwan Bang is currently a Staff AI Researcher at <a
             href="https://www.qualcomm.com/research/artificial-intelligence">Qualcomm AI Research</a>,
           where he leads cutting-edge research projects in artificial intelligence and machine learning. He obtained his
           B.S. and M.S. degrees in Electrical Engineering
-          from the Korean Advanced Institute of Science and Technology (KAIST) in 2017 and 2019, respectively. Prior to
+          from the Korea Advanced Institute of Science and Technology (KAIST) in 2017 and 2019, respectively. Prior to
           joining Qualcomm in 2023, he was an AI Researcher
           at <a href="https://www.navercorp.com/en">NAVER</a> from 2019 to 2023, where he developed FaceSign identity
           authentication systems and efficient AI pipelines.
@@ -125,59 +121,39 @@
           and serves as an active reviewer for major conferences.
         </p>
 
-        <a href="assets/Bang_Jihwan_Resume.pdf" download class="cv-link">
-          <i class="fas fa-download"></i> Download CV
-        </a>
-
-        <div class="skills">
-          <div class="container" data-aos="fade-up" data-aos-delay="100">
-            <div class="row skills-content about-detail-grid">
-              <div class="resume col-lg-6 about-interest-column">
-                <h3 class="resume-title">Research Interest</h3>
-                <ul class="about-interest-list">
-                  <li class="about-interest-item">Retrieval Augmented Generation (RAG)</li>
-                  <li class="about-interest-item">Large Language Model (LLM)</li>
-                  <li class="about-interest-item">Vision Language Model</li>
-                  <li class="about-interest-item">Continual / Lifelong Learning</li>
-                  <li class="about-interest-item">Active Learning</li>
-                  <li class="about-interest-item">On-device Learning</li>
-                </ul>
-
-                <!-- <div class="progress">
-                <span class="skill"><span>Continual/Lifelong Learning</span> <i class="val">100%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+        <div class="row about-detail-grid">
+          <div class="col-lg-6">
+            <h3 class="about-subtitle">Research Interests</h3>
+            <ul class="about-tags">
+              <li>Retrieval Augmented Generation (RAG)</li>
+              <li>Large Language Model (LLM)</li>
+              <li>Vision Language Model</li>
+              <li>Continual / Lifelong Learning</li>
+              <li>Active Learning</li>
+              <li>On-device Learning</li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <h3 class="about-subtitle">Education</h3>
+            <ul class="about-education">
+              <li>
+                <div class="edu-head">
+                  <span class="edu-degree">M.S., School of Electrical Engineering</span>
+                  <span class="edu-date">Mar 2017 – Feb 2019</span>
                 </div>
-              </div>End Skills Item -->
-              </div>
-              <div class="resume col-lg-6 about-education-column">
-                <h3 class="resume-title">Education</h3>
-                <div class="resume-item">
-                  <!-- <h4>Master of Electrical &amp; Engineering</h4> -->
-                  <h4>
-                    <i class="fa-solid fa-graduation-cap" style="color: #000; margin-right: 8px;"></i>
-                    M.S., School of Electrical Engineering
-                  </h4>
-                  <h5>Mar. 2017 - Feb. 2019</h5>
-                  <p><em>Korean Advanced Institute of Science and Technology (KAIST), Daejeon, South Korea</em></p>
-                </div><!-- Edn Resume Item -->
-
-                <div class="resume-item">
-                  <h4>
-                    <i class="fa-solid fa-graduation-cap" style="color: #000; margin-right: 8px;"></i>
-                    B.S., School of Electrical Engineering & Mathematical Science
-                  </h4>
-                  <h5>Mar. 2012 - Feb. 2017</h5>
-                  <p><em>Korean Advanced Institute of Science and Technology (KAIST), Daejeon, South Korea</em></p>
+                <div class="edu-school">Korea Advanced Institute of Science and Technology (KAIST), Daejeon, South Korea</div>
+              </li>
+              <li>
+                <div class="edu-head">
+                  <span class="edu-degree">B.S., School of Electrical Engineering &amp; Mathematical Science</span>
+                  <span class="edu-date">Mar 2012 – Feb 2017</span>
                 </div>
-              </div>
-            </div>
-
-
-
+                <div class="edu-school">Korea Advanced Institute of Science and Technology (KAIST), Daejeon, South Korea</div>
+              </li>
+            </ul>
           </div>
         </div>
-
+      </div>
 
     </section><!-- /About Section -->
 
@@ -188,38 +164,48 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Professional Experience</h2>
-        <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
       </div><!-- End Section Title -->
 
-      <div class="container">
+      <div class="container" data-aos="fade-up">
+        <div class="exp-list">
 
-        <div class="row">
+          <article class="exp-item">
+            <div class="exp-logo"><img src="assets/img/qualcomm_logo.jpg" alt="Qualcomm"></div>
+            <div class="exp-body">
+              <h3 class="exp-company">Qualcomm AI Research</h3>
+              <ol class="exp-roles">
+                <li class="exp-role is-current">
+                  <span class="exp-role-title">Staff AI Researcher</span>
+                  <span class="exp-date">2026 – Present</span>
+                </li>
+                <li class="exp-role">
+                  <span class="exp-role-title">Senior AI Researcher</span>
+                  <span class="exp-date">2023 – 2026</span>
+                </li>
+              </ol>
+              <ul>
+                <li>Researched and developed chatbot-related products deployed on Snapdragon.</li>
+              </ul>
+            </div>
+          </article>
 
-          <div class="resume-item">
-            <h4>
-              <!-- <strong>Qualcomm</strong> -->
-              <img src="assets/img/qualcomm_logo.jpg" alt="Qualcomm Logo" style="width: 120px; height: auto;">
-            </h4>
-            <h5>2023 - Present</h5>
-            <p><em>Senior AI Researcher</em></p>
-            <ul>
-              <li>Research and developed the chatbot-related products that is deployed in snapdragon.</li>
-            </ul>
-          </div><!-- Edn Resume Item -->
-
-          <div class="resume-item">
-            <h4>
-              <!-- <strong>NAVER</strong> -->
-              <img src="assets/img/naver_logo.jpeg" alt="Naver Logo" style="width: 100px; height: auto;">
-            </h4>
-            <h5>2019 - 2023</h5>
-            <p><em>AI Researcher</em></p>
-            <ul>
-              <li>Research and developed Facesign products that is employed in the headquarters.</li>
-              <li>Research and developed the product that is efficient and automated AI pipeline for selecting data
-                and finetuning model</li>
-            </ul>
-          </div><!-- Edn Resume Item -->
+          <article class="exp-item">
+            <div class="exp-logo"><img src="assets/img/naver_logo.jpeg" alt="NAVER"></div>
+            <div class="exp-body">
+              <h3 class="exp-company">NAVER</h3>
+              <ol class="exp-roles">
+                <li class="exp-role">
+                  <span class="exp-role-title">AI Researcher</span>
+                  <span class="exp-date">2019 – 2023</span>
+                </li>
+              </ol>
+              <ul>
+                <li>Researched and developed FaceSign, a face authentication product deployed at NAVER headquarters.</li>
+                <li>Researched and developed an efficient, automated AI pipeline for selecting data and fine-tuning
+                  models.</li>
+              </ul>
+            </div>
+          </article>
 
         </div>
       </div>
@@ -236,7 +222,7 @@
             <h4 class="mb-0">Qualcomm AI Orchestrator (QAIOR)</h4>
             <div class="subheading mb-3">Agentic AI for Edge Devices</div>
             <div>Research on agentic AI framework for edge devices</div>
-            <div>Design system design and build up the framework</div>
+            <div>Designed the system and built the framework</div>
           </div>
           <div class="flex-shrink-0">
             <p class="text-primary">Apr. 2023 - Present</p>
@@ -332,10 +318,6 @@
       </div>
       <div class="container publication-layout" data-aos="fade-up" data-aos-delay="100">
         <div class="publication-block">
-          <div class="publication-block-header">
-            <h4>Selected Publications</h4>
-            <p>Conference papers, journal articles, and preprints grouped together by year.</p>
-          </div>
           <div id="publications-list" class="publication-year-grid">
             <!-- Publications will be loaded dynamically from publication.json -->
           </div>
@@ -355,6 +337,24 @@
       <div class="container section-card-shell" data-aos="fade-up" data-aos-delay="100">
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
+            <h5 class="mb-0">Write Cheap, Read Smart: Efficient Memory and Agentic Retrieval for Long-Form Video QA</h5>
+            <div class="subheading mb-3">The Institute of Electronics and Information Engineers (IEIE)</div>
+          </div>
+          <div class="flex-shrink-0">
+            <p class="text-primary">Nov. 2026</p>
+          </div>
+        </div>
+        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="flex-grow-1">
+            <h5 class="mb-0">장시간 비디오 질의응답을 위한 효율적 메모리 구축과 에이전트 기반 검색</h5>
+            <div class="subheading mb-3">Chung-Ang University (CAU)</div>
+          </div>
+          <div class="flex-shrink-0">
+            <p class="text-primary">Nov. 2026</p>
+          </div>
+        </div>
+        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="flex-grow-1">
             <h5 class="mb-0">Data-centric AI: Data collecting, labeling, and synthesizing</h5>
             <div class="subheading mb-3">KENTECH</div>
           </div>
@@ -364,7 +364,7 @@
         </div>
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
-            <h5 class="mb-0">From Data Processing To Moedl Deploy: Introduction and Research Trends in MLOps
+            <h5 class="mb-0">From Data Processing To Model Deploy: Introduction and Research Trends in MLOps
               Pipeline</h5>
             <div class="subheading mb-3">Chung-Ang University (CAU)</div>
           </div>
@@ -386,10 +386,10 @@
           <div class="flex-grow-1">
             <h5 class="mb-0">Low Price, High Quality: Improve Model Performance with Small Labelling Cost</h5>
             <div class="subheading mb-3">NAVER DEVIEW</div>
-            <div>
-              <a href="https://www.slideshare.net/JihwanBang/low-price-high-quality-naver-deview-2020">[slide]</a>
-              <span>|</span>
-              <a href="https://tv.naver.com/v/16971189">[video]</a>
+            <div class="link-chips">
+              <a href="https://www.slideshare.net/JihwanBang/low-price-high-quality-naver-deview-2020"><i
+                  class="bi bi-easel"></i>Slides</a>
+              <a href="https://tv.naver.com/v/16971189"><i class="bi bi-play-circle"></i>Video</a>
             </div>
           </div>
           <div class="flex-shrink-0">
@@ -403,7 +403,7 @@
         <h2>Reviews</h2>
       </div>
 
-      <div class="container section-card-shell section-card-shell-compact" data-aos="fade-up" data-aos-delay="100" style="font-size: 18px; line-height: 1.8;">
+      <div class="container section-card-shell section-card-shell-compact" data-aos="fade-up" data-aos-delay="100">
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
             <h5 class="mb-0">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</h5>
@@ -446,7 +446,7 @@
         </div>
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
-            <h5 class="mb-0">Inernational Conference on Learning Representations (ICLR)</h5>
+            <h5 class="mb-0">International Conference on Learning Representations (ICLR)</h5>
           </div>
           <div class="flex-shrink-0">
             <p class="text-primary">2024 - Present</p>
@@ -485,7 +485,7 @@
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
             <h5>Face Recognition System and Method for Controlling the Same</h5>
-            <div>kr 10-2021-0183218</div>
+            <div>KR 10-2021-0183218</div>
           </div>
         </div>
 
@@ -493,7 +493,7 @@
           <div class="flex-grow-1">
             <h5>Efficient Active Learning for Automatic Speech Recognition via Augmented Consistency
               Regularization</h5>
-            <div>kr 10-2020-0111929</div>
+            <div>KR 10-2020-0111929</div>
           </div>
         </div>
       </div>
@@ -507,6 +507,15 @@
       </div>
 
       <div class="container section-card-shell" data-aos="fade-up" data-aos-delay="100">
+        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="flex-grow-1">
+            <h5>Outstanding Reviewer</h5>
+            <div>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</div>
+          </div>
+          <div class="flex-shrink-0">
+            <p class="text-primary">2026</p>
+          </div>
+        </div>
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
             <h5>CLOVA WOW(Innovative) Project: FaceSign</h5>
@@ -534,9 +543,8 @@
   <footer id="footer" class="footer position-relative light-background">
 
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span>
-        </p>
+      <div class="copyright">
+        <p>© 2026 Jihwan Bang</p>
       </div>
       <div class="credits">
         <!-- All the links in the footer should remain intact. -->
@@ -553,9 +561,6 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
       class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
@@ -569,7 +574,7 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js?v=20260319-2"></script>
+  <script src="assets/js/main.js?v=20261204-2"></script>
 
 </body>
 
